@@ -65,7 +65,7 @@ More in [Architecture](docs/architecture.md).
 Live KPIs, health score per residence, overdue aging, collection and maintenance trends.
 
 <p align="center">
-  <img src="assets/hero-residence.png" alt="Residence overview" width="100%">
+  <img src="assets/dashboard/30-portfolio-dark.png" alt="Residence overview" width="100%">
 </p>
 
 ### Charges and proof of payment
