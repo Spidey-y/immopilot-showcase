@@ -130,21 +130,7 @@ A seven-step wizard creates a residence. Every module exports and imports CSV wi
   <img src="assets/dashboard/32-portfolio-arabic-rtl.png" alt="Arabic RTL" width="32%">
 </p>
 
-## Tour: resident app
 
-Home hub, updates inbox, messages with staff, services, and a full profile with sessions, data copy and deletion requests.
-
-<p align="center">
-  <img src="assets/resident-strip.png" alt="Resident app" width="100%">
-</p>
-
-<p align="center">
-  <img src="assets/resident/04-home-full.png" alt="Home" width="19%">
-  <img src="assets/resident/11-charges-list.png" alt="Charges" width="19%">
-  <img src="assets/resident/10-maintenance-list.png" alt="Maintenance" width="19%">
-  <img src="assets/resident/12-assemblies-list.png" alt="Assemblies" width="19%">
-  <img src="assets/resident/14-planning.png" alt="Planning" width="19%">
-</p>
 
 ## Roles
 
@@ -156,14 +142,6 @@ Home hub, updates inbox, messages with staff, services, and a full profile with 
 | Secondary occupant | Own apartment, without money or legal notices |
 
 Permissions are enforced twice: in the API and by database row-level security. See [Architecture](docs/architecture.md).
-
-## Status
-
-| Area | State |
-| --- | --- |
-| API, all domain modules | Complete |
-| Staff dashboard | Complete |
-| Resident app | In development: authentication, home, updates, announcements, services and profile are in. Remaining screens follow |
 
 ## Contact
 
