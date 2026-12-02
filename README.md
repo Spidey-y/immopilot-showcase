@@ -62,10 +62,14 @@ More in [Architecture](docs/architecture.md).
 
 ### Portfolio and residence overview
 
-Live KPIs, health score per residence, overdue aging, collection and maintenance trends.
+Live KPIs, a health score per residence, overdue aging, collection and maintenance trends.
 
 <p align="center">
-  <img src="assets/dashboard/30-portfolio-dark.png" alt="Residence overview" width="100%">
+  <img src="assets/dashboard/01-portfolio.png" alt="Portfolio overview" width="100%">
+</p>
+<p align="center">
+  <img src="assets/dashboard/02-collection.png" alt="Collection and overdue aging" width="49%">
+  <img src="assets/dashboard/03-trends.png" alt="Trends and operations" width="49%">
 </p>
 
 ### Charges and proof of payment
@@ -73,8 +77,8 @@ Live KPIs, health score per residence, overdue aging, collection and maintenance
 No money is handled. Residents upload proof, managers approve or reject with a reason.
 
 <p align="center">
-  <img src="assets/dashboard/15-charges-list.png" alt="Charges list" width="49%">
-  <img src="assets/dashboard/16-charge-detail.png" alt="Charge detail" width="49%">
+  <img src="assets/dashboard/04-charges.png" alt="Charges awaiting review" width="49%">
+  <img src="assets/dashboard/05-charge-detail.png" alt="Charge detail" width="49%">
 </p>
 
 ### Maintenance, from request to closure
@@ -82,26 +86,24 @@ No money is handled. Residents upload proof, managers approve or reject with a r
 Status, assignee, handler note, photos and a conversation. Requests untouched for seven days are flagged overdue.
 
 <p align="center">
-  <img src="assets/dashboard/17-maintenance-list.png" alt="Maintenance list" width="49%">
-  <img src="assets/dashboard/18-maintenance-ticket.png" alt="Maintenance ticket" width="49%">
+  <img src="assets/dashboard/06-maintenance.png" alt="Maintenance list" width="49%">
+  <img src="assets/dashboard/07-ticket.png" alt="Maintenance ticket" width="49%">
 </p>
 
-### Announcements, messages and planning
+### Announcements and messages
 
 <p align="center">
-  <img src="assets/dashboard/22-announcement-detail.png" alt="Announcement" width="49%">
-  <img src="assets/dashboard/20-message-thread.png" alt="Message thread" width="49%">
-</p>
-<p align="center">
-  <img src="assets/dashboard/24-planning-month.png" alt="Planning calendar" width="100%">
+  <img src="assets/dashboard/08-announcement.png" alt="Announcement" width="49%">
+  <img src="assets/dashboard/09-conversation.png" alt="Message thread" width="49%">
 </p>
 
-### Assemblies and digital voting
+### Planning and assemblies
 
 Convocation, per-resolution votes, tally, one owner one vote. Votes cast at a paper meeting can be recorded by an admin and are flagged as such.
 
 <p align="center">
-  <img src="assets/dashboard/26-assembly-detail.png" alt="Assembly detail" width="100%">
+  <img src="assets/dashboard/10-planning.png" alt="Planning calendar" width="49%">
+  <img src="assets/dashboard/11-assembly.png" alt="Assembly with open vote" width="49%">
 </p>
 
 ### Team, audit and compliance
@@ -109,28 +111,45 @@ Convocation, per-resolution votes, tally, one owner one vote. Votes cast at a pa
 Per-manager activity pages and a read-only audit log of every change.
 
 <p align="center">
-  <img src="assets/dashboard/04-manager-detail.png" alt="Manager detail" width="49%">
-  <img src="assets/dashboard/05-company-audit-log.png" alt="Audit log" width="49%">
+  <img src="assets/dashboard/12-manager.png" alt="Manager activity" width="49%">
+  <img src="assets/dashboard/13-audit-log.png" alt="Audit log" width="49%">
 </p>
 
-### Onboarding and data portability
+### Properties, people and data portability
 
-A seven-step wizard creates a residence. Every module exports and imports CSV with a column picker.
+Every module exports and imports CSV with a column picker. A seven-step wizard creates a residence.
 
 <p align="center">
-  <img src="assets/dashboard/38-create-residence-wizard.png" alt="Create residence wizard" width="49%">
-  <img src="assets/dashboard/39-export-csv-dialog.png" alt="CSV export" width="49%">
+  <img src="assets/dashboard/14-apartments.png" alt="Apartments" width="49%">
+  <img src="assets/dashboard/15-accounts.png" alt="Accounts" width="49%">
 </p>
 
 ### Dark mode, French, Arabic (RTL)
 
 <p align="center">
-  <img src="assets/dashboard/30-portfolio-dark.png" alt="Dark mode" width="32%">
-  <img src="assets/dashboard/34-overview-french.png" alt="French" width="32%">
-  <img src="assets/dashboard/32-portfolio-arabic-rtl.png" alt="Arabic RTL" width="32%">
+  <img src="assets/dashboard/16-dark.png" alt="Dark mode" width="32%">
+  <img src="assets/dashboard/17-french.png" alt="French" width="32%">
+  <img src="assets/dashboard/18-arabic-rtl.png" alt="Arabic RTL" width="32%">
 </p>
 
+## Tour: resident app
 
+Native app for owners and occupants (Expo, React Native). The same account sees only their own apartment.
+
+<p align="center">
+  <img src="assets/mobile/home.png" alt="Home" width="24%">
+  <img src="assets/mobile/services.png" alt="Services" width="24%">
+  <img src="assets/mobile/charges.png" alt="Charges" width="24%">
+  <img src="assets/mobile/charge-detail.png" alt="Payment proof" width="24%">
+</p>
+<p align="center">
+  <img src="assets/mobile/maintenance.png" alt="Maintenance requests" width="24%">
+  <img src="assets/mobile/messages.png" alt="Messages" width="24%">
+  <img src="assets/mobile/assembly-detail.png" alt="Assembly vote" width="24%">
+  <img src="assets/mobile/profile.png" alt="Profile" width="24%">
+</p>
+
+<p align="center"><sub>Home · Services · Charges · Payment proof<br>Maintenance · Messages · Assembly vote · Profile</sub></p>
 
 ## Roles
 

@@ -60,79 +60,94 @@ Plus de détails dans [Architecture](docs/architecture.md).
 
 ### Portefeuille et résidence
 
+Indicateurs en direct, score de santé par résidence, ancienneté des impayés, tendances de recouvrement et de maintenance.
+
 <p align="center">
-  <img src="assets/hero-residence.png" alt="Vue d'une résidence" width="100%">
+  <img src="assets/dashboard/01-portfolio.png" alt="Vue du portefeuille" width="100%">
+</p>
+<p align="center">
+  <img src="assets/dashboard/02-collection.png" alt="Recouvrement et ancienneté des impayés" width="49%">
+  <img src="assets/dashboard/03-trends.png" alt="Tendances et opérations" width="49%">
 </p>
 
 ### Charges et preuves de paiement
 
-Aucun argent n'est manipulé. Le résident dépose une preuve, le responsable valide ou refuse avec un motif.
+Aucun argent n'est manipulé. Le résident dépose une preuve, le gestionnaire l'approuve ou la rejette avec un motif.
 
 <p align="center">
-  <img src="assets/dashboard/15-charges-list.png" alt="Charges" width="49%">
-  <img src="assets/dashboard/16-charge-detail.png" alt="Détail d'une charge" width="49%">
+  <img src="assets/dashboard/04-charges.png" alt="Charges à vérifier" width="49%">
+  <img src="assets/dashboard/05-charge-detail.png" alt="Détail d'une charge" width="49%">
 </p>
 
 ### Maintenance, de la demande à la clôture
 
+Statut, responsable, note de traitement, photos et conversation. Une demande sans mise à jour depuis sept jours est signalée en retard.
+
 <p align="center">
-  <img src="assets/dashboard/17-maintenance-list.png" alt="Maintenance" width="49%">
-  <img src="assets/dashboard/18-maintenance-ticket.png" alt="Ticket" width="49%">
+  <img src="assets/dashboard/06-maintenance.png" alt="Liste de maintenance" width="49%">
+  <img src="assets/dashboard/07-ticket.png" alt="Ticket de maintenance" width="49%">
 </p>
 
-### Annonces, messages, planning
+### Annonces et messages
 
 <p align="center">
-  <img src="assets/dashboard/22-announcement-detail.png" alt="Annonce" width="49%">
-  <img src="assets/dashboard/20-message-thread.png" alt="Conversation" width="49%">
-</p>
-<p align="center">
-  <img src="assets/dashboard/24-planning-month.png" alt="Planning" width="100%">
+  <img src="assets/dashboard/08-announcement.png" alt="Annonce" width="49%">
+  <img src="assets/dashboard/09-conversation.png" alt="Conversation" width="49%">
 </p>
 
-### Assemblées et vote numérique
+### Planning et assemblées
 
-Convocation, résolutions, un propriétaire une voix, dépouillement. Un vote exprimé en réunion papier peut être saisi par un administrateur et reste signalé comme tel.
+Convocation, vote par résolution, décompte, une voix par propriétaire. Les votes émis en réunion papier peuvent être saisis par un administrateur et sont marqués comme tels.
 
 <p align="center">
-  <img src="assets/dashboard/26-assembly-detail.png" alt="Assemblée" width="100%">
+  <img src="assets/dashboard/10-planning.png" alt="Calendrier du planning" width="49%">
+  <img src="assets/dashboard/11-assembly.png" alt="Assemblée avec vote ouvert" width="49%">
 </p>
 
 ### Équipe, audit, conformité
 
+Une page d'activité par gestionnaire et un journal d'audit en lecture seule de chaque modification.
+
 <p align="center">
-  <img src="assets/dashboard/04-manager-detail.png" alt="Responsable" width="49%">
-  <img src="assets/dashboard/05-company-audit-log.png" alt="Journal d'audit" width="49%">
+  <img src="assets/dashboard/12-manager.png" alt="Activité d'un gestionnaire" width="49%">
+  <img src="assets/dashboard/13-audit-log.png" alt="Journal d'audit" width="49%">
 </p>
 
-### Mise en route et portabilité
+### Biens, personnes et portabilité des données
+
+Chaque module exporte et importe du CSV avec un sélecteur de colonnes. Un assistant en sept étapes crée une résidence.
 
 <p align="center">
-  <img src="assets/dashboard/38-create-residence-wizard.png" alt="Création de résidence" width="49%">
-  <img src="assets/dashboard/39-export-csv-dialog.png" alt="Export CSV" width="49%">
+  <img src="assets/dashboard/14-apartments.png" alt="Appartements" width="49%">
+  <img src="assets/dashboard/15-accounts.png" alt="Comptes" width="49%">
 </p>
 
 ### Mode sombre, français, arabe (RTL)
 
 <p align="center">
-  <img src="assets/dashboard/30-portfolio-dark.png" alt="Mode sombre" width="32%">
-  <img src="assets/dashboard/34-overview-french.png" alt="Français" width="32%">
-  <img src="assets/dashboard/32-portfolio-arabic-rtl.png" alt="Arabe RTL" width="32%">
+  <img src="assets/dashboard/16-dark.png" alt="Mode sombre" width="32%">
+  <img src="assets/dashboard/17-french.png" alt="Français" width="32%">
+  <img src="assets/dashboard/18-arabic-rtl.png" alt="Arabe RTL" width="32%">
 </p>
 
 ## Visite : application résidents
 
-<p align="center">
-  <img src="assets/resident-strip.png" alt="Application résidents" width="100%">
-</p>
+Application native pour propriétaires et occupants (Expo, React Native). Un même compte ne voit que son propre appartement.
 
 <p align="center">
-  <img src="assets/resident/04-home-full.png" alt="Accueil" width="19%">
-  <img src="assets/resident/11-charges-list.png" alt="Charges" width="19%">
-  <img src="assets/resident/10-maintenance-list.png" alt="Maintenance" width="19%">
-  <img src="assets/resident/12-assemblies-list.png" alt="Assemblées" width="19%">
-  <img src="assets/resident/14-planning.png" alt="Planning" width="19%">
+  <img src="assets/mobile/home.png" alt="Accueil" width="24%">
+  <img src="assets/mobile/services.png" alt="Services" width="24%">
+  <img src="assets/mobile/charges.png" alt="Charges" width="24%">
+  <img src="assets/mobile/charge-detail.png" alt="Preuve de paiement" width="24%">
 </p>
+<p align="center">
+  <img src="assets/mobile/maintenance.png" alt="Demandes de maintenance" width="24%">
+  <img src="assets/mobile/messages.png" alt="Messages" width="24%">
+  <img src="assets/mobile/assembly-detail.png" alt="Vote d'assemblée" width="24%">
+  <img src="assets/mobile/profile.png" alt="Profil" width="24%">
+</p>
+
+<p align="center"><sub>Accueil · Services · Charges · Preuve de paiement<br>Maintenance · Messages · Vote d'assemblée · Profil</sub></p>
 
 ## Rôles
 
@@ -144,14 +159,6 @@ Convocation, résolutions, un propriétaire une voix, dépouillement. Un vote ex
 | Occupant secondaire | Son appartement, sans les montants ni les avis légaux |
 
 Les droits sont appliqués deux fois : dans l'API et par la sécurité au niveau des lignes de la base. Voir [Architecture](docs/architecture.md).
-
-## Avancement
-
-| Zone | État |
-| --- | --- |
-| API, tous les modules métier | Terminé |
-| Tableau de bord | Terminé |
-| Application résidents | En développement : authentification, accueil, mises à jour, annonces, services et profil sont en place. Les autres écrans suivent |
 
 ## Contact
 
